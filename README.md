@@ -1,5 +1,7 @@
 # AiPiMazeTest
 
+> **On hold (2026-12-01) pending other priorities.** See [ON-HOLD.md](ON-HOLD.md) for where things stand and how to resume.
+
 An arena where small LLM "ants", running on Raspberry Pis, try to solve 2D mazes **blind**.
 An ant never sees the map: it is told only the room it stands in and the doors out of it, and it
 has to find the Way Out by walking. A separate machine holds the real maze, keeps score, and lets
